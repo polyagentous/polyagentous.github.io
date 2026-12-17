@@ -11,13 +11,13 @@
 <meta name="description" content="Portable Agent Pack: take who you are, your context, rules, preferences and routines with you, in a tidy pack in your own cloud storage.">
 <style>
 :root{--bg:#f7f5ef;--card:#fff;--ink:#20242a;--muted:#5d6673;--green:#174c38;--green2:#2e7d5b;--line:#e3ded2;--yellow:#fff3c4;--blue:#e8f0fe;--orange:#fdf0e6}
-@media(prefers-color-scheme:dark){:root{--bg:#101418;--card:#171d24;--ink:#f2f4f6;--muted:#aeb8c2;--line:#2a333d;--yellow:#3a3319;--blue:#1d2b42;--orange:#3a2a1c} .logo-light{display:none} .logo-dark{display:block!important}}
+@media(prefers-color-scheme:dark){:root{--bg:#101418;--card:#171d24;--ink:#f2f4f6;--muted:#aeb8c2;--line:#2a333d;--yellow:#3a3319;--blue:#1d2b42;--orange:#3a2a1c} img.logo-light{display:none!important} img.logo-dark{display:block!important}}
 *{box-sizing:border-box} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
 a{color:var(--green2);font-weight:650} .wrap{max-width:1040px;margin:auto;padding:28px 20px 64px}
 nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:42px} .brand{font-weight:850;letter-spacing:-.03em;font-size:22px} .official{font-size:14px;color:var(--muted)}
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center} @media(max-width:760px){.hero{grid-template-columns:1fr}}
 h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-.055em;margin:0 0 20px} .tag{font-size:clamp(20px,3vw,28px);color:var(--muted);margin:0 0 26px}
-.logo{width:min(430px,90vw);height:auto;display:block;margin:auto} .logo-dark{display:none}
+.logo{width:min(430px,90vw);height:auto;display:block;margin:auto} img.logo-dark{display:none!important}
 .cta{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 18px 50px rgba(0,0,0,.08);margin:34px 0}
 button{appearance:none;border:0;border-radius:999px;background:var(--green);color:white;font-size:19px;font-weight:800;padding:16px 24px;cursor:pointer;width:100%} button:hover{background:var(--green2)}
 .small{font-size:14px;color:var(--muted)} textarea{width:100%;min-height:150px;margin-top:16px;border:1px solid var(--line);border-radius:16px;padding:14px;background:transparent;color:var(--ink);font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
